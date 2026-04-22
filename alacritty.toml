@@ -1,0 +1,50 @@
+live_config_reload = true
+import = [
+  "/home/kreshank/.config/alacritty/themes/theme.toml"
+]
+
+[font]
+normal.family = "AtkynsonMono Nerd Font Mono"
+normal.style = "Regular"
+size = 12.0
+offset.x = 0
+offset.y = 0
+
+[window]
+dynamic_title = true
+decorations = "full"
+startup_mode = "Windowed"
+
+[window.padding]
+x = 8
+y = 8
+
+[selection]
+save_to_clipboard = true
+
+[cursor]
+style.shape = "Block"
+style.blinking = "On"
+blink_interval = 750
+blink_timeout= 1
+unfocused_hollow = true
+
+[mouse]
+hide_when_typing = false
+bindings = [
+  { mouse = "Right", mods = "Control", action = "Paste" },
+]
+
+[keyboard]
+bindings = [
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+  { key = '\', mods = "Control", action = "ToggleViMode" },
+  { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+]
+
+[terminal]
+
+[scrolling]
+history = 10000
+multiplier = 3
